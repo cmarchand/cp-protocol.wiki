@@ -1,4 +1,4 @@
-This article is a translation of [original article](http://blog.oxiane.com/2016/08/31/deployer-son-artifact-sur-maven-central/], as english documentation was required for [some projects](http://github.com/xspec/xspec).
+This article is a translation of [original article](http://blog.oxiane.com/2016/08/31/deployer-son-artifact-sur-maven-central/), as english documentation was required for [some projects](http://github.com/xspec/xspec).
 
 We all have build open source artifacts, and always grumbled because it was difficult to deploy them to Central Maven. Hence, we declare repositories in our poms, to explain how to access to our **own** artifacts !
 
