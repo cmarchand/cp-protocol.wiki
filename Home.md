@@ -1,3 +1,3 @@
 Here are some blog-like entries...
 
-[Deploying an artifact to central maven](sdf)
+[Deploying an artifact to central maven](Deploying-Open-Source-artifact-to-Central-Maven)
