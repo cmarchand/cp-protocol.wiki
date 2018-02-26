@@ -1,1 +1,3 @@
-Welcome to the cp-protocol wiki!
+Here are some blog-like entries...
+
+[Deploying an artifact to central maven](sdf)
