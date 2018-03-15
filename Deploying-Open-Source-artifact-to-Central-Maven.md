@@ -4,7 +4,7 @@ We all have build open source artifacts, and always grumbled because it was diff
 
 I've search how to do it, I've failed to manage it, and then, with a lot perseverance, finally find the way to deploy an artifact to Central Maven ! So, I give you my recipe.
 
-If you want to deploy to Central Maven, it's not allowed ! You have to deploy to another repository, who will be automatically synchronized with Central. I've choosen [http://oss.sonatype.org](http://oss.sonatype.org). You have to create an account, you get a *login / password*.
+If you want to deploy to Central Maven, it's not allowed ! You have to deploy to another repository, which will be automatically synchronized with Central. I've choosen [http://oss.sonatype.org](http://oss.sonatype.org). You have to create an account, you get a *login / password*.
 
 First, declare this authentication to your `~/.m2/settings.xml` :
 
